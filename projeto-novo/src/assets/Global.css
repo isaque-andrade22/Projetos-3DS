@@ -1,0 +1,32 @@
+body{
+    background: linear-gradient(purple, rgb(41, 41, 255));
+    background-repeat: no-repeat;
+    text-align: center;
+
+}
+
+.cadastro-aluno{
+    font-family: Arial, Helvetica, sans-serif, cursive;
+    font-size: 60px;
+    color: white;
+
+}
+button{
+    height: 40px;
+    width: 100px;
+}
+input{
+    width: auto;
+    height: 34px;
+}
+.app{
+    font-family: 'Courier New', Courier, monospace;
+}
+.botoes{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.form{
+    display: list-item;
+
+}
